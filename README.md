@@ -1,16 +1,16 @@
-## Hi there 👋
+# Research Ramp
 
-<!--
-**ResearchRamp/ResearchRamp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Helping researchers move from idea to publication, step by step.
 
-Here are some ideas to get you started:
+Research Ramp supports PhD scholars, faculty and early-career researchers with:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Manuscript editing and preparation
+- Journal selection and safety checks
+- Data analysis and thesis support
+- MyGuide, our step-by-step AI research guide, with free journal search and checks
+
+Researchers always stay the authors of their work.
+
+Website: https://www.researchramp.com/
+MyGuide: https://si.researchramp.com/
+LinkedIn: https://www.linkedin.com/company/researchramp/
