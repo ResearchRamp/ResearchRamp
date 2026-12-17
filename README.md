@@ -11,6 +11,6 @@ Research Ramp supports PhD scholars, faculty and early-career researchers with:
 
 Researchers always stay the authors of their work.
 
-Website: https://www.researchramp.com/
-MyGuide: https://si.researchramp.com/
-LinkedIn: https://www.linkedin.com/company/researchramp/
+- Website: https://www.researchramp.com/
+- MyGuide: https://si.researchramp.com/
+- LinkedIn: https://www.linkedin.com/company/researchramp/
